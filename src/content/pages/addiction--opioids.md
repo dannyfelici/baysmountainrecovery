@@ -4,12 +4,12 @@ short: "Opioid Addiction"
 eyebrow: "Addiction Treatment"
 path: "/addiction/opioids/"
 metaTitle: "Opioid Addiction Treatment in Kingsport, TN"
-metaDescription: "Find opioid addiction treatment in Kingsport, TN. Our 25-bed facility offers compassionate, personalized medical detox and residential care."
+metaDescription: "Find opioid addiction treatment in Kingsport, TN. Our 14-bed facility offers compassionate, personalized medical detox and residential care."
 image: "reservoir-shoreline"
 lede: "Opioid addiction can leave you feeling trapped between wanting to stop using and fearing what will happen when you do. Maybe your opioid use began with a legitimate prescription for pain, or perhaps you've been struggling with fentanyl or other opioids obtained outside medical care. Whatever brought you to this point, cravings, withdrawal symptoms, and the fear of getting sick can make recovery feel overwhelming."
 faqs: [{"q": "Can you become addicted to prescription opioids?", "a": "Yes. Prescription opioids can be effective and appropriate medications for managing pain, and taking them doesn't automatically lead to addiction. However, prolonged use can increase the risk of physical dependence and opioid use disorder. Physical dependence and addiction are different conditions, so an assessment is important when opioid use becomes difficult to control 1."}, {"q": "Do I need medical detox before opioid rehab?", "a": "Not everyone needs inpatient medical detox before beginning opioid addiction treatment. The appropriate approach depends on your health, withdrawal symptoms, current opioid use, and treatment needs. Medications for opioid use disorder can often be started without completing detox first, and ongoing treatment is important because withdrawal management alone is not considered sufficient care 2."}, {"q": "Are medications used to treat opioid addiction?", "a": "Yes. Buprenorphine, methadone, and naltrexone are FDA-approved medications for opioid use disorder. These medications can help reduce opioid use, support recovery, and lower overdose risk when used appropriately. Medication availability at Bays Mountain Recovery should be confirmed directly with the admissions team (2, 3)."}, {"q": "Does insurance cover inpatient opioid addiction treatment?", "a": "Many private health insurance plans provide coverage for medically necessary opioid addiction treatment, including residential care. Your benefits, authorization requirements, and out-of-pocket costs depend on your individual policy. Call Bays Mountain Recovery at (423) 214-1113 to discuss insurance verification and available treatment options."}]
 ---
-At Bays Mountain Recovery, we provide compassionate [addiction treatment](/addiction/) for adults struggling with opioid use disorder in Kingsport, Tennessee. Our 25-bed inpatient facility brings medical detox and residential treatment together in a smaller, more personal setting where your health, experiences, and recovery goals matter.
+At Bays Mountain Recovery, we provide compassionate [addiction treatment](/addiction/) for adults struggling with opioid use disorder in Kingsport, Tennessee. Our 14-bed inpatient facility brings medical detox and residential treatment together in a smaller, more personal setting where your health, experiences, and recovery goals matter.
 
 To learn more about opioid addiction treatment at Bays Mountain Recovery, call [(423) 214-1113](tel:+14232141113).
 
@@ -63,7 +63,7 @@ Because both programs are available at our Kingsport facility, patients who need
 
 Entering opioid rehab can bring uncertainty, particularly if you've experienced difficult withdrawal symptoms, unsuccessful attempts to quit, or judgment from others. You may be worried about what treatment will involve or whether anyone will understand your circumstances.
 
-At Bays Mountain Recovery, our 25-bed inpatient setting offers a more personal recovery environment. We believe treatment should begin with compassion, respect, and an understanding that every person's experience with addiction is different.
+At Bays Mountain Recovery, our 14-bed inpatient setting offers a more personal recovery environment. We believe treatment should begin with compassion, respect, and an understanding that every person's experience with addiction is different.
 
 Some people enter treatment after years of prescription opioid use, while others are struggling with fentanyl or other substances. Your health, relationships, concerns, and recovery goals are all important parts of your story.
 
@@ -89,7 +89,7 @@ At Bays Mountain Recovery, we believe that healthier individuals help strengthen
 
 Bays Mountain Recovery is located at 2000 Greenway Street, Kingsport, TN 37660\.
 
-Our 25-bed inpatient facility welcomes adults from Kingsport, Johnson City, Bristol, Church Hill, Greeneville, and surrounding Tri-Cities communities, as well as individuals traveling from elsewhere in Tennessee.
+Our 14-bed inpatient facility welcomes adults from Kingsport, Johnson City, Bristol, Church Hill, Greeneville, and surrounding Tri-Cities communities, as well as individuals traveling from elsewhere in Tennessee.
 
 If you're searching for opioid addiction treatment near you, call [(423) 214-1113](tel:+14232141113) to learn more about our medical detox and residential programs.
 

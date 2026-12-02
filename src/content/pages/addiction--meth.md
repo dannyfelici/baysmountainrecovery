@@ -4,14 +4,14 @@ short: "Meth Addiction"
 eyebrow: "Addiction Treatment"
 path: "/addiction/meth/"
 metaTitle: "Meth Addiction Treatment in Kingsport, TN"
-metaDescription: "Find meth addiction treatment in Kingsport, TN. Our 25-bed facility offers compassionate medical detox and personalized residential care."
+metaDescription: "Find meth addiction treatment in Kingsport, TN. Our 14-bed facility offers compassionate medical detox and personalized residential care."
 image: "gazebo-lakeside"
 lede: "Meth can make you feel like you have endless energy, confidence, and control, at least in the beginning. But that rush can quickly give way to sleepless nights, crushing exhaustion, and an overwhelming need to use again. Before long, your days may revolve around finding meth, staying high, and recovering from the crash, while work, family, and everyday responsibilities fall further behind."
 faqs: [{"q": "Can someone recover from methamphetamine addiction?", "a": "Yes. Methamphetamine addiction is treatable, and many people make meaningful progress through evidence-based treatment and continued recovery support. Behavioral therapies can help people manage cravings, change patterns of substance use, and develop healthier coping skills. Recovery experiences vary, but a history of meth use doesn't prevent someone from building a healthier future (1, 2)."}, {"q": "Do I need medical detox before meth rehab?", "a": "While not everyone needs inpatient medical detox before entering residential treatment for meth addiction, a clinical assessment can help determine whether medical stabilization is necessary before beginning residential treatment. The appropriate level of care depends on your withdrawal symptoms, physical and mental health, and individual treatment needs."}, {"q": "What treatments help people overcome meth addiction?", "a": "Evidence-based behavioral therapies are important components of methamphetamine addiction treatment. Approaches such as behavioral therapies and relapse prevention planning can help people reduce substance use, recognize triggers, and strengthen recovery skills (1, 2). Treatment may also address co-occurring mental health concerns and include ongoing recovery planning."}, {"q": "Does insurance cover inpatient meth addiction treatment?", "a": "Many private health insurance plans provide coverage for medically necessary meth addiction treatment, including residential care. Coverage depends on your individual policy, benefits, and authorization requirements. Call Bays Mountain Recovery at (423) 214-1113 to discuss insurance verification and treatment options."}]
 ---
 In communities across East Tennessee and throughout the country, meth addiction has devastated lives and strained families, often leaving people feeling isolated, ashamed, and unsure whether they can ever get back to the person they used to be.
 
-At Bays Mountain Recovery, we provide compassionate [addiction treatment](/addiction/) for adults struggling with methamphetamine use disorder in Kingsport, Tennessee. Our 25-bed inpatient facility offers medical detox and residential treatment in a smaller, more personal setting.
+At Bays Mountain Recovery, we provide compassionate [addiction treatment](/addiction/) for adults struggling with methamphetamine use disorder in Kingsport, Tennessee. Our 14-bed inpatient facility offers medical detox and residential treatment in a smaller, more personal setting.
 
 We believe recovery is about more than stopping substance use. It's about helping you reconnect with yourself, rebuild your confidence, and move toward a healthier future. Call [(423) 214-1113](tel:+14232141113) to learn more about meth addiction treatment at Bays Mountain Recovery.
 
@@ -57,7 +57,7 @@ Because medical detox and residential treatment are available at the same Kingsp
 
 Methamphetamine addiction can leave you feeling isolated, discouraged, or disconnected from the people around you. Entering treatment may bring its own uncertainty, especially if you've struggled to stop using before or worry about how others will judge your experiences.
 
-At Bays Mountain Recovery, our 25-bed inpatient facility offers a smaller, more personal setting for recovery. We believe that compassion, respect, and meaningful human connection can help create an environment where people feel comfortable beginning the difficult work of change.
+At Bays Mountain Recovery, our 14-bed inpatient facility offers a smaller, more personal setting for recovery. We believe that compassion, respect, and meaningful human connection can help create an environment where people feel comfortable beginning the difficult work of change.
 
 Your experiences, challenges, and recovery goals are important parts of your treatment. Our approach emphasizes individualized care that recognizes who you are as a person, not simply the substance you've been using. As you begin establishing healthier routines and developing recovery skills, you'll also have opportunities to build trust and connect with others who understand the challenges of addiction.
 
@@ -97,7 +97,7 @@ At Bays Mountain Recovery, we believe that helping individuals overcome addictio
 
 Bays Mountain Recovery is located at 2000 Greenway Street, Kingsport, TN 37660\.
 
-Our 25-bed inpatient facility welcomes adults from Kingsport, Johnson City, Bristol, Greeneville, Church Hill, and surrounding Tri-Cities communities, as well as individuals traveling from elsewhere in Tennessee.
+Our 14-bed inpatient facility welcomes adults from Kingsport, Johnson City, Bristol, Greeneville, Church Hill, and surrounding Tri-Cities communities, as well as individuals traveling from elsewhere in Tennessee.
 
 If you're looking for meth addiction treatment near you, call [(423) 214-1113](tel:+14232141113) and speak to our compassionate team about our medical detox and residential programs.
 

@@ -12,7 +12,7 @@ export const site = {
     state: 'TN',
     zip: '37660',
   },
-  beds: 25,
+  beds: 14,
   // While true, every page is noindex and robots.txt blocks crawling.
   // Set to false at launch.
   staging: true,

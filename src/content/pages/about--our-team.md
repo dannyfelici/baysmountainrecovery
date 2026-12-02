@@ -14,7 +14,7 @@ At Bays Mountain Recovery in Kingsport, Tennessee, we believe meaningful recover
 
 ## A Smaller Setting Where Relationships Matter
 
-Our 25-bed inpatient facility provides medical detox and residential addiction treatment in one location. Unlike outpatient programs, where patients return home between appointments, adults in our care live at the facility while receiving treatment.
+Our 14-bed inpatient facility provides medical detox and residential addiction treatment in one location. Unlike outpatient programs, where patients return home between appointments, adults in our care live at the facility while receiving treatment.
 
 This creates opportunities for patients and care professionals to become familiar with one another over time. As you move through treatment, the people supporting your recovery can gain a deeper understanding of your experiences, challenges, strengths, and goals.
 
@@ -45,7 +45,7 @@ Our commitment is to create an environment where adults seeking recovery feel co
 
 ## Compassionate Addiction Treatment in Kingsport, TN
 
-Bays Mountain Recovery serves adults with substance use disorders and co-occurring mental health conditions at our 25-bed facility in Kingsport, Tennessee.
+Bays Mountain Recovery serves adults with substance use disorders and co-occurring mental health conditions at our 14-bed facility in Kingsport, Tennessee.
 
 Our philosophy reflects the values of the East Tennessee communities we serve: compassion, connection, respect, and a commitment to helping people build healthier lives. We believe that supporting individuals in recovery also strengthens families and the communities they call home.
 

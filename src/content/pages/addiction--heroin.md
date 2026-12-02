@@ -4,14 +4,14 @@ short: "Heroin Addiction"
 eyebrow: "Addiction Treatment"
 path: "/addiction/heroin/"
 metaTitle: "Heroin Rehab in Kingsport, TN"
-metaDescription: "Find heroin rehab in Kingsport, TN. Our 25-bed facility offers compassionate medical detox and residential addiction treatment."
+metaDescription: "Find heroin rehab in Kingsport, TN. Our 14-bed facility offers compassionate medical detox and residential addiction treatment."
 image: "reservoir-calm"
 lede: "Heroin is rarely where someone imagines their life will lead. For some, addiction begins with prescription painkillers, followed by increasingly desperate attempts to find more pills as dependence takes hold. Eventually, heroin may become a cheaper, more accessible alternative."
 faqs: [{"q": "Can heroin addiction be treated successfully?", "a": "Yes. Heroin addiction is treatable, and people can make meaningful progress with evidence-based care and continued support. Treatment may include medications for opioid use disorder, behavioral therapies, and recovery planning. Although recovery experiences vary, appropriate treatment can reduce opioid use, lower overdose risk, and help people build healthier lives (2, 3)."}, {"q": "Do I need heroin detox before residential rehab?", "a": "Not everyone needs inpatient medical detox before entering residential treatment. The appropriate approach depends on your heroin use, physical health, withdrawal symptoms, and individual needs. A clinical assessment can help determine the appropriate level of care. Medications for opioid use disorder can often be started without completing detox first, and withdrawal management alone is not sufficient treatment for addiction 2."}, {"q": "Are medications used to treat heroin addiction?", "a": "Yes. Buprenorphine, methadone, and naltrexone are FDA-approved medications for opioid use disorder, including addiction involving heroin. These medications work in different ways to help reduce opioid use, manage cravings, or block opioid effects. Medication treatment can be an important part of continued recovery and should be guided by qualified medical professionals (2, 3)."}, {"q": "Does insurance cover inpatient heroin rehab?", "a": "Many health insurance plans provide coverage for medically necessary heroin addiction treatment, including residential rehab. Your coverage depends on your individual policy, benefits, and authorization requirements. Call Bays Mountain Recovery at (423) 214-1113 to discuss insurance verification and available treatment options."}]
 ---
 What began as an effort to manage pain or avoid withdrawal can spiral into a daily struggle to find the next dose, keep from getting sick, and hold together a life that's slowly coming apart. The shame, isolation, and fear can make asking for help feel almost impossible.
 
-At Bays Mountain Recovery, we understand that the path into heroin addiction can be complicated, but it doesn't have to define your future. Our 25-bed inpatient facility in Kingsport, Tennessee, provides compassionate [addiction treatment](/addiction/) through medical detox and residential care.
+At Bays Mountain Recovery, we understand that the path into heroin addiction can be complicated, but it doesn't have to define your future. Our 14-bed inpatient facility in Kingsport, Tennessee, provides compassionate [addiction treatment](/addiction/) through medical detox and residential care.
 
 In our smaller, more personal setting, you'll be treated with dignity and respect as you begin rebuilding your health, stability, and hope for the future. Call [(423) 214-1113](tel:+14232141113) to learn more about heroin rehab at Bays Mountain Recovery.
 
@@ -67,7 +67,7 @@ While detox can help address withdrawal, ongoing evidence-based treatment, inclu
 
 ## A Place to Rebuild Trust and Find Support
 
-Heroin addiction often carries a heavy burden of stigma, leaving you feeling judged, isolated, or defined by your past. At Bays Mountain Recovery, our 25-bed inpatient facility offers a smaller, more personal setting where compassion, respect, and meaningful connections are central to recovery.
+Heroin addiction often carries a heavy burden of stigma, leaving you feeling judged, isolated, or defined by your past. At Bays Mountain Recovery, our 14-bed inpatient facility offers a smaller, more personal setting where compassion, respect, and meaningful connections are central to recovery.
 
 * **Feel respected, not judged**. Your past doesn't define who you are, and you deserve to be treated with dignity and understanding throughout your recovery.
 * **Build trust through personal connections**. In our smaller residential setting, you'll have opportunities to develop familiar, supportive relationships with the people involved in your care.
@@ -104,7 +104,7 @@ At Bays Mountain Recovery, we believe that supporting individuals in recovery al
 
 Bays Mountain Recovery is located at 2000 Greenway Street, Kingsport, TN 37660\.
 
-Our 25-bed inpatient facility welcomes adults from Kingsport, Johnson City, Bristol, Greeneville, Church Hill, and surrounding Tri-Cities communities, as well as individuals traveling from elsewhere in Tennessee.
+Our 14-bed inpatient facility welcomes adults from Kingsport, Johnson City, Bristol, Greeneville, Church Hill, and surrounding Tri-Cities communities, as well as individuals traveling from elsewhere in Tennessee.
 
 If you're searching for heroin rehab near you, call [(423) 214-1113](tel:+14232141113) to learn more about our medical detox and residential treatment programs.
 

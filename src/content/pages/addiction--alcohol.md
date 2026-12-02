@@ -4,12 +4,12 @@ short: "Alcohol Addiction"
 eyebrow: "Addiction Treatment"
 path: "/addiction/alcohol/"
 metaTitle: "Alcohol Rehab in Kingsport, TN"
-metaDescription: "Find inpatient alcohol rehab in Kingsport, TN. Our 25-bed facility offers personalized addiction treatment, medical detox, and residential care."
+metaDescription: "Find inpatient alcohol rehab in Kingsport, TN. Our 14-bed facility offers personalized addiction treatment, medical detox, and residential care."
 image: "reservoir-reflection"
 lede: "Maybe you've promised yourself or someone you love that you'll stop drinking, only to find yourself reaching for alcohol again. What once seemed like a way to relax or manage stress may now be affecting your health, relationships, and everyday life. You know something needs to change, but figuring out how to make that change can feel overwhelming."
 faqs: [{"q": "How do I know if I need inpatient alcohol rehab?", "a": "Inpatient alcohol rehab may be appropriate if you've struggled to stop drinking, repeatedly returned to alcohol after trying to quit, or need more structure than outpatient treatment provides. Your health, drinking history, living situation, and recovery needs all influence the appropriate level of care. A clinical assessment can help determine whether residential treatment is right for you."}, {"q": "Do I have to complete alcohol detox before entering rehab?", "a": "Not everyone needs medical detox before beginning alcohol rehab. However, people who have developed physical dependence may experience dangerous withdrawal symptoms when they stop drinking. An assessment can help determine whether detox is necessary before entering residential treatment."}, {"q": "Can alcohol addiction treatment help if I've relapsed before?", "a": "Yes. Returning to alcohol use doesn't mean recovery is impossible. Alcohol use disorder is a complex condition, and setbacks can occur. Treatment can help you recognize factors that contributed to a return to drinking, develop stronger coping skills, and create a recovery plan that better addresses your needs 2."}, {"q": "Does insurance cover inpatient alcohol rehab?", "a": "Many private health insurance plans cover medically necessary alcohol addiction treatment, including residential rehab. Coverage depends on your specific policy, benefits, and authorization requirements. Call Bays Mountain Recovery at (423) 214-1113 to discuss insurance verification and treatment options."}]
 ---
-At Bays Mountain Recovery, we provide compassionate [addiction treatment](/addiction/) for adults struggling with alcohol use disorder in Kingsport, Tennessee. Our 25-bed inpatient facility offers medical detox and residential alcohol rehab in a smaller, more personal setting. We believe recovery begins with understanding your experiences, respecting your needs, and helping you build a healthier future.
+At Bays Mountain Recovery, we provide compassionate [addiction treatment](/addiction/) for adults struggling with alcohol use disorder in Kingsport, Tennessee. Our 14-bed inpatient facility offers medical detox and residential alcohol rehab in a smaller, more personal setting. We believe recovery begins with understanding your experiences, respecting your needs, and helping you build a healthier future.
 
 Call [(423) 214-1113](tel:+14232141113) to learn more about alcohol rehab at Bays Mountain Recovery.
 
@@ -57,11 +57,11 @@ This connection helps create a smoother path from physical stabilization into th
 
 Entering alcohol rehab can feel intimidating. You're stepping away from familiar routines, leaving behind everyday responsibilities, and trusting other people to help you through a deeply personal experience.
 
-At Bays Mountain Recovery, our 25-bed inpatient setting is designed around a more personal approach to recovery. We believe meaningful change begins when people feel seen, heard, and respected.
+At Bays Mountain Recovery, our 14-bed inpatient setting is designed around a more personal approach to recovery. We believe meaningful change begins when people feel seen, heard, and respected.
 
 * **Your experiences matter.** Your concerns, relationships, strengths, and hopes for the future are all important parts of your recovery. We believe treatment should recognize who you are as a person, not define you by your addiction.
 * **Our treatment philosophy emphasizes individualized care.** We believe in meeting you where you are, treating you with compassion, and developing a treatment plan that reflects your unique needs and recovery goals.
-* **A smaller residential setting encourages connection.** Our 25-bed facility offers a more personal environment where you can build trust, share experiences, and learn from others who understand the challenges of addiction.
+* **A smaller residential setting encourages connection.** Our 14-bed facility offers a more personal environment where you can build trust, share experiences, and learn from others who understand the challenges of addiction.
 
 Recovery takes work, but you deserve an environment where compassion and connection are part of that journey.
 
@@ -97,7 +97,7 @@ At Bays Mountain Recovery, we believe that healthier individuals help strengthen
 
 Bays Mountain Recovery is located at 2000 Greenway Street, Kingsport, TN 37660\.
 
-Our 25-bed facility welcomes individuals from Kingsport, Johnson City, Bristol, Greeneville, Church Hill, and surrounding Tri-Cities communities, as well as adults traveling from elsewhere in Tennessee.
+Our 14-bed facility welcomes individuals from Kingsport, Johnson City, Bristol, Greeneville, Church Hill, and surrounding Tri-Cities communities, as well as adults traveling from elsewhere in Tennessee.
 
 If you're looking for inpatient alcohol rehab near you, call [(423) 214-1113](tel:+14232141113) to learn more about our treatment programs.
 

@@ -4,13 +4,13 @@ short: "Our Facility"
 eyebrow: "About Us"
 path: "/about/facility/"
 metaTitle: "Our Addiction Treatment Facility in Kingsport, TN"
-metaDescription: "Explore our 25-bed addiction treatment facility in Kingsport, TN, offering medical detox and residential care in the foothills of the Appalachians."
+metaDescription: "Explore our 14-bed addiction treatment facility in Kingsport, TN, offering medical detox and residential care in the foothills of the Appalachians."
 image: "gazebo-wide"
 lede: "The environment where you begin recovery can make an important difference in how you feel about seeking help. When you're stepping away from familiar routines and facing the challenges of addiction, you deserve a place where you can feel welcomed, respected, and supported."
 hidden: true
 faqs: []
 ---
-At Bays Mountain Recovery, our 25-bed inpatient addiction treatment facility in Kingsport, Tennessee, is designed around a smaller, more personal approach to recovery. Here, compassionate care and meaningful human connections are central to our philosophy, helping you focus on your health and the opportunities ahead.
+At Bays Mountain Recovery, our 14-bed inpatient addiction treatment facility in Kingsport, Tennessee, is designed around a smaller, more personal approach to recovery. Here, compassionate care and meaningful human connections are central to our philosophy, helping you focus on your health and the opportunities ahead.
 
 Set amid the wooded ridges and rolling valleys of Northeast Tennessee, our facility reflects our belief that recovery should offer an opportunity to slow down, find stability, and begin again.
 
@@ -18,7 +18,7 @@ Set amid the wooded ridges and rolling valleys of Northeast Tennessee, our facil
 
 Entering addiction treatment can feel overwhelming, especially when you're uncertain about what to expect. At Bays Mountain Recovery, we believe recovery begins with treating you as a person, not defining you by your addiction.
 
-Our 25-bed facility offers a more intimate residential setting where your experiences, concerns, and recovery goals matter. Rather than expecting everyone to follow the same path, our approach emphasizes individualized care, compassion, and respect.
+Our 14-bed facility offers a more intimate residential setting where your experiences, concerns, and recovery goals matter. Rather than expecting everyone to follow the same path, our approach emphasizes individualized care, compassion, and respect.
 
 We believe a supportive treatment environment should help you:
 
@@ -68,7 +68,7 @@ Our connection to East Tennessee reflects a larger commitment to helping people 
 2000 Greenway Street
 Kingsport, TN 37660
 
-Whether you're exploring treatment for yourself or someone you love, our admissions team can answer questions about our 25-bed facility, medical detox, residential treatment, and the next steps toward recovery.
+Whether you're exploring treatment for yourself or someone you love, our admissions team can answer questions about our 14-bed facility, medical detox, residential treatment, and the next steps toward recovery.
 
 Call [(423) 214-1113](tel:+14232141113) or [contact us online](/contact/) to learn more about Bays Mountain Recovery and begin your recovery journey.
 

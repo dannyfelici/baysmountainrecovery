@@ -107,7 +107,7 @@ Learn more about the [addictions we treat](/addiction/) at Bays Mountain Recover
 
 Your surroundings can make a meaningful difference during addiction recovery. Stepping away from familiar triggers and daily pressures gives you an opportunity to focus on your health, reflect on your experiences, and begin making positive changes.
 
-Bays Mountain Recovery is located in Kingsport, Tennessee, serving adults from the Tri-Cities region and communities throughout the state. Our 25-bed inpatient facility offers medical detox and residential addiction treatment in a setting dedicated to recovery.
+Bays Mountain Recovery is located in Kingsport, Tennessee, serving adults from the Tri-Cities region and communities throughout the state. Our 14-bed inpatient facility offers medical detox and residential addiction treatment in a setting dedicated to recovery.
 
 We understand that entering treatment can bring feelings of uncertainty, fear, or even shame. Our approach emphasizes compassion, dignity, and respect. You deserve to be heard, supported, and treated as a person, not defined by your addiction.
 

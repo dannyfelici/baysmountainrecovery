@@ -107,7 +107,7 @@ We believe people shouldn't have to leave behind their dignity or sense of belon
 
 Bays Mountain Recovery is located at 2000 Greenway Street, Kingsport, TN 37660\.
 
-Our planned 25-bed inpatient facility is designed to provide medical detox and residential addiction treatment for adults with substance use disorders and co-occurring mental health conditions.
+Our planned 14-bed inpatient facility is designed to provide medical detox and residential addiction treatment for adults with substance use disorders and co-occurring mental health conditions.
 
 Our Kingsport location is intended to serve adults from throughout Northeast Tennessee, including Johnson City, Bristol, Greeneville, Church Hill, and surrounding Tri-Cities communities.
 
