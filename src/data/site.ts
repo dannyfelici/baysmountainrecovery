@@ -79,14 +79,13 @@ export const sectionLabels: Record<string, string> = {
   contact: 'Contact',
 };
 
-// Logo files in public/images/insurance/. `h` is the display height in px,
-// tuned so the logos look balanced at their different aspect ratios.
+// Insurance providers, shown as text only. The client can't use the carriers' logos.
 export const payers = [
-  { name: 'Blue Cross Blue Shield', logo: '/images/insurance/bcbs.svg', h: 38 },
-  { name: 'Aetna', logo: '/images/insurance/aetna.svg', h: 26 },
-  { name: 'Cigna Healthcare', logo: '/images/insurance/cigna.svg', h: 48 },
-  { name: 'UnitedHealthcare', logo: '/images/insurance/unitedhealthcare.svg', h: 40 },
-  { name: 'Humana', logo: '/images/insurance/humana.svg', h: 24 },
+  { name: 'Blue Cross Blue Shield' },
+  { name: 'Aetna' },
+  { name: 'Cigna Healthcare' },
+  { name: 'UnitedHealthcare' },
+  { name: 'Humana' },
 ];
 
 export const mapEmbed =

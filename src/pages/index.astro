@@ -151,11 +151,11 @@ const features = [
         <p>We work with many major insurance providers, including Blue Cross Blue Shield, Aetna, Cigna, UnitedHealthcare, and Humana.</p>
         <p style="margin: 0">Contact us at <a href={site.phoneHref}>{site.phone}</a> or <a href="/insurance-verification/">verify your insurance online</a>. We’re here to help.</p>
       </div>
-      <div class="payers">
+      <ul class="payers" aria-label="Insurance providers we work with">
         {payers.map((p) => (
-          <div><img src={p.logo} alt={p.name} style={`height: ${p.h}px`} loading="lazy" /></div>
+          <li>{p.name}</li>
         ))}
-      </div>
+      </ul>
     </div>
   </section>
 

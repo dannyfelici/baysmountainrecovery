@@ -113,11 +113,11 @@ const schema = [
         <p>We work with many major insurance providers, including Blue Cross Blue Shield, Aetna, Cigna, UnitedHealthcare, and Humana. Coverage for medically necessary addiction treatment depends on your plan, benefits, and clinical needs.</p>
         <p style="margin: 0">Don't see your provider? <a href={site.phoneHref}>Call us</a> to check your plan.</p>
       </div>
-      <div class="payers">
+      <ul class="payers" aria-label="Insurance providers we work with">
         {payers.map((p) => (
-          <div><img src={p.logo} alt={p.name} style={`height: ${p.h}px`} loading="lazy" /></div>
+          <li>{p.name}</li>
         ))}
-      </div>
+      </ul>
     </div>
   </section>
 
