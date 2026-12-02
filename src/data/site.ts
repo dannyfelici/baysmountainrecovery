@@ -55,6 +55,7 @@ export const nav: NavItem[] = [
     href: '/contact/',
     children: [{ label: 'Insurance Verification', href: '/insurance-verification/' }],
   },
+  { label: 'Careers', href: '/careers/' },
 ];
 
 export const footerLinks = [
@@ -65,6 +66,7 @@ export const footerLinks = [
   { label: 'Therapies', href: '/therapies/' },
   { label: 'Insurance Verification', href: '/insurance-verification/' },
   { label: 'Contact', href: '/contact/' },
+  { label: 'Careers', href: '/careers/' },
 ];
 
 // Breadcrumb labels for section roots

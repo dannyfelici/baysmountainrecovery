@@ -1,0 +1,99 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import TornEdge from '../components/TornEdge.astro';
+import { site } from '../data/site';
+
+// Open roles. Each "apply" link goes to the posting on Indeed and opens in a new tab.
+// To add a role, add an object here. To close one, delete it.
+const jobs = [
+  {
+    title: 'Psychiatric Mental Health Nurse Practitioner (PMHNP)',
+    team: 'Medical',
+    url: 'https://www.indeed.com/viewjob?jk=9574e7dfeefbbb38',
+    body: [
+      'The Psychiatric Mental Health Nurse Practitioner (PMHNP) provides comprehensive psychiatric and substance use disorder assessment, diagnosis, treatment, and medication management for individuals receiving addiction and behavioral health services. Working collaboratively with an interdisciplinary treatment team, the PMHNP develops and implements evidence-based treatment plans, manages withdrawal protocols, prescribes medications including medications for opioid and alcohol use disorders, and ensures high-quality, trauma-informed patient care. The role requires strong clinical judgment, knowledge of ASAM criteria and co-occurring disorders, proficiency in electronic health records, and participation in a rotating on-call schedule to support patient needs and continuity of care.',
+    ],
+  },
+  {
+    title: 'Clinical Director',
+    team: 'Clinical leadership',
+    url: 'https://www.indeed.com/viewjob?jk=4bdecf687fbd50c4&from=appshareandroid',
+    body: [
+      'The Clinical Director’s primary responsibility is to ensure that clients receive a quality standard of care. The Clinical Director accomplishes this by setting a clinical vision and providing leadership, support, and development to the clinical team, ensuring staff have the direction, training, resources, and support needed to deliver coordinated care consistent with the organization’s mission and clinical model. The role also holds the entire organization accountable for interacting with clients in a supportive, respectful manner. In addition, the Clinical Director advises organizational leadership on the department’s workforce needs, team development, morale, capacity, and barriers that may affect client care or the organization’s ability to achieve its vision.',
+      'The Clinical Director also supports other facility leadership to ensure smooth daily operations across the facility. This includes coordinating staffing, scheduling, and coverage, and working collaboratively to resolve issues promptly so that clients experience consistent, uninterrupted care.',
+    ],
+  },
+  {
+    title: 'Business Development and Marketing Representative',
+    team: 'Business development',
+    url: 'https://www.indeed.com/viewjob?jk=7a5e53487acb13d6',
+    body: [
+      'Responsible for developing and maintaining referral relationships, increasing admissions through ethical outreach and marketing efforts, and serving as a liaison between referral sources, clients, and treatment teams. Identifies growth opportunities, educates community partners on services, tracks referral and admission data, and supports organizational goals through exceptional customer service, responsiveness, and collaboration.',
+    ],
+  },
+];
+
+const schema = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: `${site.url}/` },
+      { '@type': 'ListItem', position: 2, name: 'Careers', item: `${site.url}/careers/` },
+    ],
+  },
+];
+---
+
+<BaseLayout
+  title="Careers | Bays Mountain Recovery in Kingsport, TN"
+  description="Join the team at Bays Mountain Recovery, a medical detox and residential addiction treatment facility in Kingsport, TN. View open positions and apply."
+  schema={schema}
+>
+  <section class="page-hero">
+    <img src="/images/gazebo-lakeside-800.webp" alt="" />
+    <div class="container page-hero-inner">
+      <div class="page-hero-copy">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="/">Home</a></li>
+            <li><span aria-current="page">Careers</span></li>
+          </ol>
+        </nav>
+        <p class="eyebrow">Careers</p>
+        <h1>Careers at Bays Mountain Recovery</h1>
+        <p class="lede">We’re building a team in Kingsport, TN, to provide medical detox and residential addiction treatment for adults in Northeast Tennessee. If you want to help people begin recovery with compassion, dignity, and respect, we’d like to hear from you.</p>
+      </div>
+    </div>
+    <TornEdge position="bottom" />
+  </section>
+
+  <section class="container section--tight" style="max-width: 62rem">
+    <h2>Open Positions</h2>
+    <p class="job-count">{jobs.length} open {jobs.length === 1 ? 'position' : 'positions'} · Kingsport, TN</p>
+    <div class="job-list">
+      {jobs.map((j) => (
+        <article class="job">
+          <p class="job-team">{j.team}</p>
+          <h3>{j.title}</h3>
+          {j.body.map((para) => <p>{para}</p>)}
+          <a class="btn job-apply" href={j.url} target="_blank" rel="noopener">
+            View and apply on Indeed
+            <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3H3v10h10v-3M9 2h5v5M14 2 7 9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+            <span class="sr-only"> (opens in a new tab)</span>
+          </a>
+        </article>
+      ))}
+    </div>
+  </section>
+
+  <section class="container section--tight" style="padding-bottom: var(--section)">
+    <div class="panel">
+      <div>
+        <h2 style="font-size: clamp(1.6rem, 2.6vw, 2rem)">Why Work at Bays Mountain Recovery</h2>
+        <p>Our 25-bed facility brings medical detox and residential treatment together under one roof. You’ll work alongside an interdisciplinary team of medical, clinical, and peer recovery staff who share a trauma-informed, evidence-based approach to care.</p>
+        <p style="margin: 0">Every role here helps adults in East Tennessee take the first steps toward recovery, and helps their families and communities heal too.</p>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

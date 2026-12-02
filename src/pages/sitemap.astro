@@ -23,6 +23,7 @@ const mainPages = [
   ...groups.filter((g) => g.children.length === 0 && g.parent).map((g) => ({ name: g.label, href: g.parent!.data.path })),
   { name: 'Contact', href: '/contact/' },
   { name: 'Insurance Verification', href: '/insurance-verification/' },
+  { name: 'Careers', href: '/careers/' },
 ];
 
 const schema = [

@@ -231,6 +231,16 @@ address { font-style: normal; }
 .prose .care-card h3 { margin: 0 0 .6rem; font-size: 1.3rem; }
 .care-card p { margin: 0; font-size: .95rem; color: var(--umber); }
 
+/* Careers */
+.job-count { margin: -.25rem 0 1.5rem; color: var(--umber); font-size: .95rem; }
+.job-list { display: grid; gap: 1.25rem; }
+.job { background: var(--white); border: 1px solid var(--line); border-left: 4px solid var(--rust-bright); border-radius: var(--radius); padding: 2rem; }
+.job h3 { font-size: clamp(1.35rem, 2.2vw, 1.65rem); margin: 0 0 .75rem; }
+.job p { color: var(--umber); }
+.job-team { margin: 0 0 .35rem; font-size: .8rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--rust) !important; }
+.job-apply { margin-top: .5rem; gap: .5rem; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+
 /* Contact */
 .contact-grid { display: flex; flex-wrap: wrap; gap: 3rem; align-items: flex-start; }
 .contact-form { flex: 2 1 480px; background: var(--white); border-radius: 18px; padding: 2rem; box-shadow: 0 10px 30px rgba(46,34,23,.08); display: grid; gap: 1.1rem; }
