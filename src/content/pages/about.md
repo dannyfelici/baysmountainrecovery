@@ -13,6 +13,29 @@ Located in Kingsport, Tennessee, Bays Mountain Recovery is dedicated to helping 
 
 We're proud to be part of East Tennessee, and our commitment extends beyond the individuals who seek treatment. We recognize that healthier individuals can help build stronger families, and stronger families help create healthier communities.
 
+## Compassionate, Evidence-Based Care at Bays Mountain Recovery
+
+At Bays Mountain Recovery in Kingsport, we treat the whole person, not just the symptoms. Grounded in a trauma-informed perspective, our integrated approach helps adults heal from co-occurring mental health challenges and substance use disorders.
+
+Our licensed clinical and medical teams help clients build emotional resilience, clarity, and lasting recovery. They do this through proven, evidence-based therapies:
+
+* Cognitive Behavioral Therapy (CBT)
+* Dialectical Behavior Therapy (DBT)
+* Acceptance and Commitment Therapy (ACT)
+* Motivational Interviewing (MI)
+* Mindfulness
+* Somatic and Expressive Therapies
+
+## Whole-Person Medical & Recovery Support
+
+At Bays Mountain Recovery, lasting healing happens when three kinds of support work together: medical expertise, proven clinical therapies, and guidance from people who have walked the path of recovery themselves.
+
+<div class="care-grid">
+<div class="care-card"><h3>Medical Providers &amp; 24/7 Nursing Care</h3><p>Licensed medical providers and compassionate nursing staff oversee comprehensive psychiatric evaluations, personalized medication management, physical health monitoring, and safe stabilization.</p></div>
+<div class="care-card"><h3>Medication-Assisted Treatment (MAT)</h3><p>When clinically appropriate, evidence-based MAT options are thoughtfully integrated into our care plans to ease cravings, support neurological healing, and strengthen the foundation for long-term recovery.</p></div>
+<div class="care-card"><h3>Peer Support &amp; Paraprofessional Staff</h3><p>Certified Peer Recovery Specialists and trained recovery staff walk alongside you every day—offering lived-experience mentorship, encouragement, daily structure, and real-world guidance from people who truly understand the journey.</p></div>
+</div>
+
 ## Our Approach to Addiction Treatment
 
 We believe meaningful recovery begins when people feel heard, respected, and supported. Addiction is a complex condition that affects everyone differently, and treatment should recognize the unique experiences, challenges, and strengths of each person.

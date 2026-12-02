@@ -23,14 +23,11 @@ export const site = {
 export type NavItem = { label: string; href: string; children?: { label: string; href: string }[] };
 
 export const nav: NavItem[] = [
-  {
-    label: 'About',
-    href: '/about/',
-    children: [
-      { label: 'Our Team', href: '/about/our-team/' },
-      { label: 'Our Facility', href: '/about/facility/' },
-    ],
-  },
+  // Our Team and Our Facility are hidden for now (hidden: true in their .md files).
+  // To bring them back, remove that flag and restore these children:
+  // { label: 'Our Team', href: '/about/our-team/' },
+  // { label: 'Our Facility', href: '/about/facility/' },
+  { label: 'About', href: '/about/' },
   {
     label: 'Detox',
     href: '/detox/',

@@ -15,6 +15,8 @@ const pages = defineCollection({
     image: z.string(),
     lede: z.string(),
     faqs: z.array(z.object({ q: z.string(), a: z.string() })).default([]),
+    // Hidden pages aren't built, linked in the nav, or listed in either sitemap.
+    hidden: z.boolean().default(false),
   }),
 });
 

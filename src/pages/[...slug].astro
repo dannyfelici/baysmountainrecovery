@@ -5,7 +5,7 @@ import TornEdge from '../components/TornEdge.astro';
 import { site, sectionLabels, imageAlt } from '../data/site';
 
 export async function getStaticPaths() {
-  const pages = await getCollection('pages');
+  const pages = await getCollection('pages', (p) => !p.data.hidden);
   return pages.map((entry) => ({
     params: { slug: entry.data.path.replace(/^\/|\/$/g, '') },
     props: { entry },

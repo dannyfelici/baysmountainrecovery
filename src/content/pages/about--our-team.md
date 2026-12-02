@@ -7,6 +7,7 @@ metaTitle: "Our Clinical Team | Bays Mountain Recovery"
 metaDescription: "Learn about the compassionate approach of our addiction treatment team in Kingsport, TN, supporting medical detox and residential recovery."
 image: "boardwalk-gazebo"
 lede: "When you're entering addiction treatment, the people who care for you can make an unfamiliar experience feel more welcoming. You're trusting others with your health, sharing deeply personal experiences, and beginning a journey that may feel overwhelming. You deserve to be met with compassion, understanding, and respect."
+hidden: true
 faqs: []
 ---
 At Bays Mountain Recovery in Kingsport, Tennessee, we believe meaningful recovery begins with human connection. [Our approach](/about/) to addiction treatment reflects that philosophy, bringing together medical care, therapeutic support, and individualized attention in a smaller, more personal setting.
