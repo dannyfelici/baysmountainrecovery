@@ -115,8 +115,6 @@ Our Kingsport location is intended to serve adults from throughout Northeast Ten
 
 We recognize the importance of having a supportive place to focus on recovery, away from everyday pressures and familiar substance use triggers. Our facility is being developed around that need, providing a setting dedicated to addiction treatment and personal growth.
 
-Learn more about [our facility](/about/facility/) and the treatment environment at Bays Mountain Recovery.
-
 ### Driving Directions to Bays Mountain Recovery
 
 Kingsport is connected to neighboring communities by several major highways, making our facility accessible to adults and families traveling throughout Northeast Tennessee.
