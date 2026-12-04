@@ -15,7 +15,7 @@ export const site = {
   beds: 14,
   // While true, every page is noindex and robots.txt blocks crawling.
   // Set to false at launch.
-  staging: true,
+  staging: false,
   // Google Tag Manager container
   gtmId: 'GTM-W4TTKVHJ',
 };
