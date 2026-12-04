@@ -111,8 +111,6 @@ Our planned 14-bed inpatient facility is designed to provide medical detox and r
 
 Our Kingsport location is intended to serve adults from throughout Northeast Tennessee, including Johnson City, Bristol, Greeneville, Church Hill, and surrounding Tri-Cities communities.
 
-<div class="map-embed"><iframe title="Map to Bays Mountain Recovery, 2000 Greenway Street, Kingsport, TN" src="https://www.google.com/maps?q=2000+Greenway+Street,+Kingsport,+TN+37660&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
-
 We recognize the importance of having a supportive place to focus on recovery, away from everyday pressures and familiar substance use triggers. Our facility is being developed around that need, providing a setting dedicated to addiction treatment and personal growth.
 
 ### Driving Directions to Bays Mountain Recovery

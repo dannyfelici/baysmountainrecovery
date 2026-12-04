@@ -88,6 +88,7 @@ export const payers = [
   { name: 'Humana' },
 ];
 
+// Not used right now: maps are off until the Google Business Profile is live.
 export const mapEmbed =
   'https://www.google.com/maps?q=2000+Greenway+Street,+Kingsport,+TN+37660&output=embed';
 

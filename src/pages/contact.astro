@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import TornEdge from '../components/TornEdge.astro';
-import { site, mapEmbed } from '../data/site';
+import { site } from '../data/site';
 
 const schema = [
   {
@@ -64,8 +64,6 @@ const schema = [
         </div>
       </aside>
     </div>
-    <div class="map-embed">
-      <iframe title="Map to Bays Mountain Recovery, 2000 Greenway Street, Kingsport, TN" src={mapEmbed} loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-    </div>
+    {/* Map removed until the Google Business Profile is live. Restore with mapEmbed from site.ts. */}
   </section>
 </BaseLayout>
