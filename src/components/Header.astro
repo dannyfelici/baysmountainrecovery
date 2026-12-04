@@ -49,4 +49,9 @@ const caret = '<svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true
       </div>
     </details>
   </div>
+  {site.announcement && (
+    <div class="announcement" role="status">
+      <p class="container">{site.announcement}</p>
+    </div>
+  )}
 </header>
