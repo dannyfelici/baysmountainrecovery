@@ -146,7 +146,7 @@ p { margin: 0 0 1em; }
 .payers { flex: 2 1 480px; display: flex; flex-wrap: wrap; justify-content: center; gap: .75rem; list-style: none; margin: 0; padding: 0; }
 .payers li { flex: 0 1 calc(33.333% - .5rem); min-width: 140px; min-height: 84px; border-radius: 10px; background: var(--white); border: 1px solid var(--line); display: flex; align-items: center; justify-content: center; padding: .75rem 1rem; text-align: center; font-family: var(--font-head); font-weight: 500; font-size: 1.15rem; line-height: 1.2; color: var(--brown); }
 .map-embed { margin: 1.5rem 0; border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line); background: var(--linen); }
-.split > img.location-photo { max-width: none; height: auto; min-height: 340px; align-self: stretch; }
+.split > img.location-photo { flex: 1 1 480px; min-width: 0; max-width: none; height: 440px; }
 .map-embed iframe { display: block; width: 100%; height: 380px; border: 0; }
 address { font-style: normal; }
 
