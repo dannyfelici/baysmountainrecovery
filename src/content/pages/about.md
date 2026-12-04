@@ -103,6 +103,12 @@ Bays Mountain Recovery is committed to being a resource for adults seeking addic
 
 We believe people shouldn't have to leave behind their dignity or sense of belonging when they ask for help. Recovery should offer opportunities to rediscover those connections and build a healthier future.
 
+## How Bays Mountain Got Its Name
+
+The story goes that hundreds of years ago, Native Americans in this area told of a large bay horse that lived on the mountain. People tried many times to catch it and never could. When they finally found the horse dead, they believed its spirit still roamed the mountain, and out of respect they named the mountain for it.
+
+The bay horse appears in our logo, alongside a rising sun that stands for a new day and still water that stands for rest. All three come from the landscape around Kingsport.
+
 ## Our Addiction Treatment Facility in Kingsport, TN
 
 Bays Mountain Recovery is located at 2000 Greenway Street, Kingsport, TN 37660\.
