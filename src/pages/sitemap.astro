@@ -5,7 +5,7 @@ import TornEdge from '../components/TornEdge.astro';
 import { site, sectionLabels } from '../data/site';
 
 const pages = await getCollection('pages', (p) => !p.data.hidden);
-const order = ['about', 'detox', 'residential-treatment', 'addiction', 'therapies'];
+const order = ['about', 'detox', 'residential-treatment', 'addiction', 'therapies', 'co-occurring-disorders'];
 
 // Group pages by section; the section's own page leads the group.
 const groups = order.map((key) => {
