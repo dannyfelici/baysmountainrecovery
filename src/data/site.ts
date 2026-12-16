@@ -78,6 +78,7 @@ export const sectionLabels: Record<string, string> = {
   'residential-treatment': 'Residential Treatment',
   addiction: 'Addiction Treatment',
   therapies: 'Therapies',
+  'co-occurring-disorders': 'Co-Occurring Disorders',
   contact: 'Contact',
 };
 
@@ -109,4 +110,5 @@ export const imageAlt: Record<string, string> = {
   'forest-hillside': 'A wooded hillside above the water at Bays Mountain Park',
   'lily-pads': 'Lily pads on dark, still water at Bays Mountain Park',
   'stone-steps': 'Stone steps and a small cascade at the Bays Mountain dam',
+  'blue-ridge-sunrise-laurel': 'Sunrise over layered mountain ridges with mountain laurel in bloom in the foreground',
 };
