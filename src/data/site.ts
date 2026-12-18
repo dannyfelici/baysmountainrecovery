@@ -110,6 +110,7 @@ export const imageAlt: Record<string, string> = {
   'forest-hillside': 'A wooded hillside above the water at Bays Mountain Park',
   'lily-pads': 'Lily pads on dark, still water at Bays Mountain Park',
   'stone-steps': 'Stone steps and a small cascade at the Bays Mountain dam',
+  'bays-mountain-kingsport-ridge': 'Bays Mountain rising above the rooftops of Kingsport, Tennessee',
   'forest-path-sunbeams': 'Sunbeams through morning mist on a dirt path in a green forest',
   'blue-ridge-sunrise-laurel': 'Sunrise over layered mountain ridges with mountain laurel in bloom in the foreground',
 };
