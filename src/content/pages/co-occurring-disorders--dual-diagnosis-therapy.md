@@ -11,7 +11,12 @@ faqs: [{"q": "What If I Am Not Sure I Have a Mental Health Condition?", "a": "Sy
 ---
 ## What Dual Diagnosis Therapy Looks Like
 
-Dual diagnosis therapy is counseling for a substance use disorder and a mental health condition together. In your sessions, you and your therapist look at how each condition affects the other: how anxiety or low mood can lead to drinking or using, and how substance use can make symptoms worse. Common examples are [depression](/co-occurring-disorders/depression/) and [anxiety](/co-occurring-disorders/anxiety/), two of the [co-occurring disorders](/co-occurring-disorders/) we treat.
+<div class="callout">
+<p class="callout-label">Definition</p>
+<p>Dual diagnosis therapy is counseling for a substance use disorder and a mental health condition together.</p>
+</div>
+
+In your sessions, you and your therapist look at how each condition affects the other: how anxiety or low mood can lead to drinking or using, and how substance use can make symptoms worse. Common examples are [depression](/co-occurring-disorders/depression/) and [anxiety](/co-occurring-disorders/anxiety/), two of the [co-occurring disorders](/co-occurring-disorders/) we treat.
 
 ## Keeping One Plan for Both Conditions
 
@@ -19,15 +24,33 @@ When the two conditions are treated separately, each can end up with its own pla
 
 ## Individual and Group Sessions
 
-Therapy at Bays Mountain Recovery includes [individual and group counseling](/therapies/). In individual sessions, you work privately with a therapist on what triggers your substance use and how it connects to your symptoms. You also practice coping skills that fit your life. In group sessions, you meet with other people in recovery, share what you have been through and hear how others have handled cravings and setbacks.
+Therapy at Bays Mountain Recovery includes [individual and group counseling](/therapies/).
+
+<div class="care-grid">
+<div class="care-card"><h3>Individual Sessions</h3><p>You work privately with a therapist on what triggers your substance use and how it connects to your symptoms. You also practice coping skills that fit your life.</p></div>
+<div class="care-card"><h3>Group Sessions</h3><p>You meet with other people in recovery, share what you have been through and hear how others have handled cravings and setbacks.</p></div>
+</div>
 
 ## What to Expect at the Start
 
-Treatment starts with an assessment of your substance use, your physical and mental health and what is going on in your life. If you need medical detox first, the early days focus on withdrawal. Withdrawal can make it hard to concentrate in counseling, so therapy usually takes up more of your time once it eases. In residential treatment, your days may include counseling, therapeutic activities and addiction education.
+<figure class="pathway" aria-labelledby="pathway-title">
+<p class="pathway-title" id="pathway-title">From Assessment to Continuing Care</p>
+<p class="pathway-sub">One plan across each stage of care</p>
+<ol class="pathway-steps">
+<li><strong>Assessment</strong><span>Your substance use, your physical and mental health and what is going on in your life</span></li>
+<li><strong>Medical detox, if you need it</strong><span>Withdrawal is managed with medical monitoring</span></li>
+<li><strong>Residential treatment</strong><span>Counseling, therapeutic activities and addiction education</span></li>
+<li><strong>Continuing care plan</strong><span>A plan for support after you leave</span></li>
+</ol>
+</figure>
+
+If you need medical detox first, the early days focus on withdrawal. Withdrawal can make it hard to concentrate in counseling, so therapy usually takes up more of your time once it eases.
 
 ## Help Right Now
 
-If you are thinking about suicide, call or text 988 to reach the 988 Suicide & Crisis Lifeline, or chat at 988lifeline.org. If you are in immediate danger, call 911.
+<div class="safety-note">
+<p>If you are thinking about suicide, call or text 988 to reach the 988 Suicide &amp; Crisis Lifeline, or chat at 988lifeline.org. If you are in immediate danger, call 911.</p>
+</div>
 
 ## Getting Started
 
