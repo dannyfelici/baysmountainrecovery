@@ -112,5 +112,6 @@ export const imageAlt: Record<string, string> = {
   'stone-steps': 'Stone steps and a small cascade at the Bays Mountain dam',
   'bays-mountain-kingsport-ridge': 'Bays Mountain rising above the rooftops of Kingsport, Tennessee',
   'forest-path-sunbeams': 'Sunbeams through morning mist on a dirt path in a green forest',
+  'mountain-laurel-closeup': 'Mountain laurel blooming in the woods of Northeast Tennessee',
   'blue-ridge-sunrise-laurel': 'Sunrise over layered mountain ridges with mountain laurel in bloom in the foreground',
 };
