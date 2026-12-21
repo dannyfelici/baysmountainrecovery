@@ -1,0 +1,56 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import TornEdge from '../../components/TornEdge.astro';
+import { site, imageAlt } from '../../data/site';
+
+const posts = (await getCollection('blog', (p) => !p.data.hidden)).sort(
+  (a, b) => b.data.published.getTime() - a.data.published.getTime() || a.data.title.localeCompare(b.data.title),
+);
+
+const schema = [
+  {
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: `${site.url}/` },
+      { '@type': 'ListItem', position: 2, name: 'Blog', item: `${site.url}/blog/` },
+    ],
+  },
+];
+---
+
+<BaseLayout
+  title="Blog | Bays Mountain Recovery in Kingsport, TN"
+  description="Plain answers to common questions about alcohol, drugs, mental health, and recovery from Bays Mountain Recovery in Kingsport, TN."
+  schema={schema}
+  pageKind="CollectionPage"
+>
+  <section class="page-hero">
+    <img src="/images/reservoir-calm-800.webp" alt="" />
+    <div class="container page-hero-inner">
+      <div class="page-hero-copy">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <ol><li><a href="/">Home</a></li><li><span aria-current="page">Blog</span></li></ol>
+        </nav>
+        <p class="eyebrow">Blog</p>
+        <h1>Bays Mountain Recovery Blog</h1>
+        <p class="lede">Plain answers to common questions about alcohol, drugs, mental health, and recovery.</p>
+      </div>
+    </div>
+    <TornEdge position="bottom" />
+  </section>
+
+  <section class="container section--tight" style="padding-bottom: var(--section)">
+    <div class="post-grid">
+      {posts.map((p) => (
+        <article class="post-card">
+          <img src={`/images/${p.data.image}-800.webp`} alt={imageAlt[p.data.image] ?? ''} width="800" height="600" loading="lazy" />
+          <div>
+            <h2><a href={`/blog/${p.id}/`}>{p.data.title}</a></h2>
+            <p>{p.data.metaDescription}</p>
+          </div>
+        </article>
+      ))}
+    </div>
+  </section>
+</BaseLayout>

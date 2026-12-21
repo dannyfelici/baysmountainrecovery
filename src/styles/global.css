@@ -220,6 +220,41 @@ address { font-style: normal; }
 .safety-note { margin: 1.25rem 0; padding: 1.25rem 1.5rem; background: var(--white); border: 1px solid var(--line); border-left: 4px solid var(--olive); border-radius: 0 var(--radius) var(--radius) 0; }
 .safety-note p { margin: 0; color: var(--ink); }
 
+.safety-note p + ul { margin: .5rem 0 0; }
+.info-box { margin: 1.5rem 0 2rem; padding: 1.5rem 1.75rem; background: var(--linen); border-radius: var(--radius); }
+.info-box h3 { margin-top: 0; }
+.info-box ul { margin-bottom: 0; }
+.info-box li:last-child { margin-bottom: 0; }
+.care-card ul { margin: 0; padding-left: 1.1rem; font-size: .95rem; color: var(--umber); }
+
+/* Data tables: rows stack into cards on phones */
+.data-table { width: 100%; margin: 1.5rem 0; border-collapse: separate; border-spacing: 0; background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; font-size: .95rem; line-height: 1.5; }
+.data-table th, .data-table td { padding: .85rem 1.1rem; text-align: left; vertical-align: top; }
+.data-table thead th { background: var(--brown); color: var(--cream); font-weight: 600; }
+.data-table tbody th { color: var(--brown); font-weight: 600; }
+.data-table tbody td { color: var(--umber); }
+.data-table tbody tr + tr > * { border-top: 1px solid var(--line); }
+@media (max-width: 640px) {
+  .data-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .data-table, .data-table tbody, .data-table tr, .data-table th, .data-table td { display: block; }
+  .data-table tbody tr { padding: .85rem 1.1rem; }
+  .data-table tbody tr + tr { border-top: 1px solid var(--line); }
+  .data-table tbody tr + tr > * { border-top: 0; }
+  .data-table tbody th, .data-table tbody td { padding: .15rem 0; }
+  .data-table td::before { content: attr(data-label) ": "; font-weight: 600; color: var(--brown); }
+}
+
+/* Blog */
+.post-date { margin: 1rem 0 0; font-size: .9rem; color: var(--umber); }
+.post-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem; }
+.post-card { background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+.post-card img { width: 100%; height: 220px; object-fit: cover; }
+.post-card > div { padding: 1.5rem 1.75rem; }
+.post-card h2 { font-size: 1.4rem; line-height: 1.25; margin: 0 0 .6rem; }
+.post-card h2 a { color: var(--brown); text-decoration: none; }
+.post-card h2 a:hover { text-decoration: underline; }
+.post-card p { margin: 0; color: var(--umber); font-size: .95rem; }
+
 .pathway { margin: 2rem 0; padding: 2rem; background: var(--linen); border-radius: 18px; text-align: center; }
 .pathway-title { font-family: var(--font-head); font-size: 1.6rem; font-weight: 600; color: var(--brown); margin: 0; }
 .pathway-sub { color: var(--umber); margin: .25rem 0 1.5rem; }

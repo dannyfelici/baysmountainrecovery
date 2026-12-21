@@ -144,7 +144,7 @@ For assistance finding our facility or learning more about admissions, call [(42
 
 Getting help for addiction shouldn't feel more complicated than it needs to be. If you're considering residential treatment, our team can help you understand the next steps and answer questions about the admissions process.
 
-Many health insurance plans provide coverage for medically necessary residential substance use disorder treatment. However, your benefits, eligibility, and out-of-pocket costs depend on your individual policy and treatment needs.
+Many [health insurance plans provide coverage](/insurance-verification/does-insurance-cover-rehab/) for medically necessary residential substance use disorder treatment. However, your benefits, eligibility, and out-of-pocket costs depend on your individual policy and treatment needs.
 
 Our team can help you explore your options and understand what information may be needed before admission.
 
