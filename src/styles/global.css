@@ -312,3 +312,26 @@ address { font-style: normal; }
 .checklist-plain { margin: 0; padding-left: 1.2rem; color: var(--umber); font-size: .95rem; }
 .checklist-plain li { margin-bottom: .35rem; }
 .checklist-plain li::marker { color: var(--rust); }
+
+/* Content photos (client request, Dec 2026): photos rest slightly off the
+   page and enlarge a little on hover, so pictures never read as flush.
+   Hero/background images and logos are left alone; add data-static to any
+   photo that should stay still. The brush-edged photo keeps its torn edge,
+   which clips shadows, so it only scales. */
+.split > img:not([data-static]),
+.prose figure img:not([data-static]) {
+  position: relative;
+  transition: scale .35s ease, box-shadow .35s ease;
+}
+.split > img:not(.brush-img):not([data-static]),
+.prose figure img:not([data-static]) {
+  box-shadow: 0 10px 30px rgba(46,34,23,.10);
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .split > img:not([data-static]):hover,
+  .prose figure img:not([data-static]):hover {
+    z-index: 2;
+    scale: 1.04;
+    box-shadow: 0 22px 48px rgba(46,34,23,.20);
+  }
+}
