@@ -3,37 +3,49 @@ import '../styles/global.css';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import { site } from '../data/site';
+import { organization, website, webPage, type PageKind } from '../data/schema';
 
 interface Props {
   title: string;
   description: string;
   schema?: object[];
+  pageKind?: PageKind;
+  about?: object;
+  image?: string;
   ctaTitle?: string;
   ctaText?: string;
 }
 
-const { title, description, schema = [], ctaTitle, ctaText } = Astro.props;
+const { title, description, schema = [], pageKind, about, image, ctaTitle, ctaText } = Astro.props;
 const canonical = new URL(Astro.url.pathname, site.url).href;
 
-const business = {
+// One JSON-LD @graph per page: organization, website, this page, then the page's own items.
+const extras = schema.map((s: any) => {
+  const { ['@context']: _ctx, ...rest } = s;
+  if (rest['@type'] === 'BreadcrumbList' && !rest['@id']) rest['@id'] = `${canonical}#breadcrumb`;
+  if (rest['@type'] === 'FAQPage' && !rest['@id']) rest['@id'] = `${canonical}#faq`;
+  return rest;
+});
+const hasBreadcrumb = extras.some((s: any) => s['@type'] === 'BreadcrumbList');
+const isHome = Astro.url.pathname === '/';
+const graph = {
   '@context': 'https://schema.org',
-  '@type': 'MedicalClinic',
-  '@id': `${site.url}/#organization`,
-  name: site.name,
-  url: site.url,
-  telephone: '+1-423-214-1113',
-  logo: `${site.url}/images/bays-mountain-recovery-logo.png`,
-  image: `${site.url}/images/og-default.jpg`,
-  address: {
-    '@type': 'PostalAddress',
-    streetAddress: site.address.street,
-    addressLocality: site.address.city,
-    addressRegion: site.address.state,
-    postalCode: site.address.zip,
-    addressCountry: 'US',
-  },
-  medicalSpecialty: 'Addiction Medicine',
+  '@graph': [
+    organization,
+    website,
+    webPage({
+      url: canonical,
+      title,
+      description,
+      kind: pageKind,
+      image: image ?? `${site.url}/images/og-default.jpg`,
+      about,
+      hasBreadcrumb,
+    }),
+    ...extras,
+  ],
 };
+if (isHome) (graph['@graph'][2] as any).mainEntity = { '@id': organization['@id'] };
 ---
 
 <!doctype html>
@@ -70,8 +82,7 @@ const business = {
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Poppins:wght@400;500;600;700&display=swap" />
-    <script type="application/ld+json" set:html={JSON.stringify(business)} />
-    {schema.map((s) => <script type="application/ld+json" set:html={JSON.stringify(s)} />)}
+    <script type="application/ld+json" set:html={JSON.stringify(graph)} />
   </head>
   <body>
     <!-- Google Tag Manager (noscript) -->
