@@ -2,7 +2,8 @@
 title: "How Can You Tell Whether Depression or Drinking Came First?"
 metaDescription: "Hard to tell if depression or drinking came first? Learn how the two connect, which clues can help, and what a professional will ask to sort it out."
 image: "forest-canopy"
-published: 2026-12-21
+published: 2026-12-28
+hidden: true
 lede: "It is often hard to tell on your own, especially while you are still drinking. Alcohol and depression can each lead to the other, and they share many of the same signs. The best clues are your mood before you drank regularly and your mood after several weeks without alcohol. You do not need the answer before you ask for help."
 faqs: [{"q": "Will Quitting Alcohol Help My Depression?", "a": "It often does, especially if the depression started after your drinking got heavier. Many people notice a change within a month. If you still feel low after that, or you feel worse at any point, see a doctor."}, {"q": "How Long Does Alcohol Affect Your Mood After You Stop?", "a": "Your mood may be low for the first several days. Depression caused by alcohol usually lifts within three to four weeks, though sleep can take longer to recover, and poor sleep can keep your mood down."}, {"q": "What Is Anhedonia?", "a": "Anhedonia means losing interest or pleasure in things you used to enjoy, such as food, music, or time with friends. It is a main sign of depression, and it can also happen with heavy drinking."}]
 ---
