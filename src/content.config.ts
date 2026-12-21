@@ -20,4 +20,19 @@ const pages = defineCollection({
   }),
 });
 
-export const collections = { pages };
+// Blog posts, served at /blog/<file name>/.
+const blog = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/blog' }),
+  schema: z.object({
+    title: z.string(),
+    metaDescription: z.string(),
+    image: z.string(),
+    published: z.coerce.date(),
+    lede: z.string(),
+    faqs: z.array(z.object({ q: z.string(), a: z.string() })).default([]),
+    // Hidden posts aren't built or listed anywhere.
+    hidden: z.boolean().default(false),
+  }),
+});
+
+export const collections = { pages, blog };

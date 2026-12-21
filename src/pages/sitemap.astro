@@ -5,7 +5,8 @@ import TornEdge from '../components/TornEdge.astro';
 import { site, sectionLabels } from '../data/site';
 
 const pages = await getCollection('pages', (p) => !p.data.hidden);
-const order = ['about', 'detox', 'residential-treatment', 'addiction', 'therapies', 'co-occurring-disorders'];
+const posts = (await getCollection('blog', (p) => !p.data.hidden)).sort((a, b) => a.data.title.localeCompare(b.data.title));
+const order = ['about', 'detox', 'residential-treatment', 'addiction', 'therapies', 'co-occurring-disorders', 'areas-we-serve', 'insurance-verification'];
 
 // Group pages by section; the section's own page leads the group.
 const groups = order.map((key) => {
@@ -22,7 +23,6 @@ const mainPages = [
   { name: 'Home', href: '/' },
   ...groups.filter((g) => g.children.length === 0 && g.parent).map((g) => ({ name: g.label, href: g.parent!.data.path })),
   { name: 'Contact', href: '/contact/' },
-  { name: 'Insurance Verification', href: '/insurance-verification/' },
   { name: 'Careers', href: '/careers/' },
 ];
 
@@ -69,12 +69,20 @@ const schema = [
       </div>
       {sections.map((g) => (
         <div class="sitemap-group">
-          <h2>{g.parent ? <a href={g.parent.data.path}>{g.label}</a> : g.label}</h2>
+          <h2><a href={g.parent?.data.path ?? `/${g.key}/`}>{g.label}</a></h2>
           <ul>
             {g.children.map((c) => <li><a href={c.data.path}>{c.data.short}</a></li>)}
           </ul>
         </div>
       ))}
+      {posts.length > 0 && (
+        <div class="sitemap-group">
+          <h2><a href="/blog/">Blog</a></h2>
+          <ul>
+            {posts.map((p) => <li><a href={`/blog/${p.id}/`}>{p.data.title}</a></li>)}
+          </ul>
+        </div>
+      )}
     </div>
   </section>
 </BaseLayout>

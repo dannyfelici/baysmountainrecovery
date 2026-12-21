@@ -145,7 +145,7 @@ If you need help finding our facility or want to ask about admissions, call [(42
 
 Seeking help for addiction can feel like a big step, and questions about admissions or insurance can add to the stress. Our team is here to help you understand the process and what to expect.
 
-Many health insurance plans may provide coverage for medically necessary detox services, but benefits and out-of-pocket costs vary from one policy to another. The best way to understand your options is to [contact](/contact/) Bays Mountain Recovery directly.
+Many [health insurance plans may provide coverage](/insurance-verification/does-insurance-cover-rehab/) for medically necessary detox services, but benefits and out-of-pocket costs vary from one policy to another. The best way to understand your options is to [contact](/contact/) Bays Mountain Recovery directly.
 
 ## Start Your Recovery Journey with Medical Detox in Kingsport, TN
 

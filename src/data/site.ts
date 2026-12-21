@@ -66,7 +66,9 @@ export const footerLinks = [
   { label: 'Residential Treatment', href: '/residential-treatment/' },
   { label: 'Addiction Treatment', href: '/addiction/' },
   { label: 'Therapies', href: '/therapies/' },
+  { label: 'Areas We Serve', href: '/areas-we-serve/' },
   { label: 'Insurance Verification', href: '/insurance-verification/' },
+  { label: 'Blog', href: '/blog/' },
   { label: 'Contact', href: '/contact/' },
   { label: 'Careers', href: '/careers/' },
 ];
@@ -79,6 +81,9 @@ export const sectionLabels: Record<string, string> = {
   addiction: 'Addiction Treatment',
   therapies: 'Therapies',
   'co-occurring-disorders': 'Co-Occurring Disorders',
+  'areas-we-serve': 'Areas We Serve',
+  'insurance-verification': 'Insurance Verification',
+  blog: 'Blog',
   contact: 'Contact',
 };
 

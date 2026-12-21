@@ -1,0 +1,122 @@
+---
+import { getCollection, render } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import TornEdge from '../../components/TornEdge.astro';
+import { site, imageAlt } from '../../data/site';
+import { ids } from '../../data/schema';
+
+export async function getStaticPaths() {
+  const posts = await getCollection('blog', (p) => !p.data.hidden);
+  return posts.map((entry) => ({ params: { slug: entry.id }, props: { entry } }));
+}
+
+const { entry } = Astro.props;
+const { Content, headings } = await render(entry);
+const d = entry.data;
+const url = `${site.url}/blog/${entry.id}/`;
+const image = `${site.url}/images/${d.image}.webp`;
+const iso = d.published.toISOString().slice(0, 10);
+const shown = d.published.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
+
+const toc = headings.filter((h) => h.depth === 2);
+const crumbs = [
+  { name: 'Home', href: '/' },
+  { name: 'Blog', href: '/blog/' },
+  { name: d.title, href: `/blog/${entry.id}/` },
+];
+
+const schema: object[] = [
+  {
+    '@type': 'BreadcrumbList',
+    itemListElement: crumbs.map((c, i) => ({
+      '@type': 'ListItem',
+      position: i + 1,
+      name: c.name,
+      item: new URL(c.href, site.url).href,
+    })),
+  },
+  {
+    '@type': 'BlogPosting',
+    '@id': `${url}#article`,
+    headline: d.title,
+    description: d.metaDescription,
+    image,
+    datePublished: iso,
+    // Published under the organization until a named author and clinical reviewer are confirmed.
+    author: { '@id': ids.org },
+    publisher: { '@id': ids.org },
+    mainEntityOfPage: { '@id': `${url}#webpage` },
+    inLanguage: 'en-US',
+  },
+];
+if (d.faqs.length) {
+  schema.push({
+    '@type': 'FAQPage',
+    mainEntity: d.faqs.map((f) => ({
+      '@type': 'Question',
+      name: f.q,
+      acceptedAnswer: { '@type': 'Answer', text: f.a },
+    })),
+  });
+}
+---
+
+<BaseLayout title={d.title} description={d.metaDescription} schema={schema} image={image}>
+  <section class="page-hero">
+    <img src={`/images/${d.image}-800.webp`} alt="" />
+    <div class="container page-hero-inner">
+      <div class="page-hero-copy">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <ol>
+            {crumbs.map((c, i) => (
+              <li>{i < crumbs.length - 1 ? <a href={c.href}>{c.name}</a> : <span aria-current="page">{c.name}</span>}</li>
+            ))}
+          </ol>
+        </nav>
+        <p class="eyebrow">Blog</p>
+        <h1>{d.title}</h1>
+        <p class="lede" set:html={d.lede} />
+        <p class="post-date">Published <time datetime={iso}>{shown}</time></p>
+        <div class="btn-row">
+          <a class="btn" href={site.phoneHref}>Call {site.phone}</a>
+          <a class="btn-outline" href="/insurance-verification/">Check your insurance</a>
+        </div>
+      </div>
+    </div>
+    <TornEdge position="bottom" />
+  </section>
+
+  <div class="container page-body">
+    <aside class="page-sidebar">
+      {/* Hidden until clinical staff are hired. To restore, uncomment:
+      <p class="reviewer">Clinically reviewed by [Clinician name, credentials]<br />Last reviewed [Month DD, YYYY]</p>
+      */}
+      {toc.length > 2 && (
+        <nav class="toc" aria-label="On this page">
+          <p class="toc-title">On this page</p>
+          <ul>
+            {toc.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}
+          </ul>
+        </nav>
+      )}
+      <div class="sidebar-cta">
+        <p class="title">Questions about treatment?</p>
+        <p class="sub">Talk with admissions. It’s free and confidential.</p>
+        <a class="btn-light" href={site.phoneHref}>{site.phone}</a>
+      </div>
+    </aside>
+    <article class="prose">
+      <figure class="hero-figure">
+        <img
+          src={`/images/${d.image}-800.webp`}
+          srcset={`/images/${d.image}-800.webp 800w, /images/${d.image}.webp 1440w`}
+          sizes="(min-width: 1100px) 860px, 100vw"
+          alt={imageAlt[d.image] ?? ''}
+          width="1440" height="1080"
+          loading="lazy"
+        />
+      </figure>
+      <Content />
+    </article>
+  </div>
+</BaseLayout>
