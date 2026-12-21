@@ -3,6 +3,7 @@ import { getCollection, render } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import TornEdge from '../components/TornEdge.astro';
 import { site, sectionLabels, imageAlt } from '../data/site';
+import { aboutFor } from '../data/schema';
 
 export async function getStaticPaths() {
   const pages = await getCollection('pages', (p) => !p.data.hidden);
@@ -47,7 +48,14 @@ if (d.faqs.length) {
 }
 ---
 
-<BaseLayout title={d.metaTitle} description={d.metaDescription} schema={schema}>
+<BaseLayout
+  title={d.metaTitle}
+  description={d.metaDescription}
+  schema={schema}
+  pageKind={d.path === '/about/' ? 'AboutPage' : aboutFor(d.path) ? 'MedicalWebPage' : 'WebPage'}
+  about={aboutFor(d.path)}
+  image={`${site.url}/images/${d.image}.webp`}
+>
   <section class="page-hero">
     <img src={`/images/${d.image}-800.webp`} alt="" />
     <div class="container page-hero-inner">
