@@ -128,7 +128,7 @@ Some people move through detox more quickly, while others need a longer period o
 
 Bays Mountain Recovery is located at 2000 Greenway Street, Kingsport, TN 37660\.
 
-We provide medical detox and continued addiction treatment for adults in Northeast Tennessee. We welcome patients from Kingsport, Johnson City, Bristol, Greeneville, Church Hill, and surrounding Tri-Cities communities, as well as adults traveling from elsewhere in the region.
+We provide medical detox and continued addiction treatment for adults in Northeast Tennessee. We welcome patients from Kingsport, Johnson City, Bristol, Greeneville, Church Hill, and [surrounding Tri-Cities communities](/areas-we-serve/), as well as adults traveling from elsewhere in the region.
 
 ### Driving Directions to Bays Mountain Recovery
 

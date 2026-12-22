@@ -95,7 +95,7 @@ If you're searching for opioid addiction treatment near you, call [(423) 214-111
 
 ## Insurance and Admissions for Opioid Rehab
 
-Many health insurance plans cover medically necessary opioid addiction treatment, including inpatient care. Coverage, authorization requirements, and out-of-pocket costs depend on your individual benefits.
+Many [health insurance plans cover](/insurance-verification/does-insurance-cover-rehab/) medically necessary opioid addiction treatment, including inpatient care. Coverage, authorization requirements, and out-of-pocket costs depend on your individual benefits.
 
 We work with many major insurance providers. Our team can help you understand the admissions process, discuss insurance verification, and explore the appropriate level of care for your needs.
 

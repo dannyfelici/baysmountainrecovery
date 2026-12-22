@@ -228,7 +228,7 @@ Whether you're seeking fentanyl detox, heroin withdrawal treatment, or help with
 
 ## Insurance and Admissions for Opioid Detox
 
-Many health insurance plans provide coverage for medically necessary opioid withdrawal management and addiction treatment. However, benefits, authorization requirements, and out-of-pocket costs vary by policy.
+Many [health insurance plans provide coverage](/insurance-verification/does-insurance-cover-rehab/) for medically necessary opioid withdrawal management and addiction treatment. However, benefits, authorization requirements, and out-of-pocket costs vary by policy.
 
 If you're considering opioid detox, an assessment can help determine your treatment needs and whether inpatient withdrawal management is appropriate.
 

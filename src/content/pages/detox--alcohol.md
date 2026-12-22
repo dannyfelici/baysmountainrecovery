@@ -162,7 +162,7 @@ Call [(423) 214-1113](tel:+14232141113) for more information about alcohol detox
 
 ## Insurance and Admissions for Alcohol Detox
 
-Many health insurance plans provide coverage for medically necessary alcohol detox, although benefits, authorization requirements, and out-of-pocket expenses vary by policy.
+Many [health insurance plans provide coverage](/insurance-verification/does-insurance-cover-rehab/) for medically necessary alcohol detox, although benefits, authorization requirements, and out-of-pocket expenses vary by policy.
 
 If you're considering alcohol detox at Bays Mountain Recovery, our team can help you understand the admissions process and discuss your insurance and treatment options.
 

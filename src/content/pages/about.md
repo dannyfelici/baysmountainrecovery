@@ -123,8 +123,8 @@ We recognize the importance of having a supportive place to focus on recovery, a
 
 Kingsport is connected to neighboring communities by several major highways, making our facility accessible to adults and families traveling throughout Northeast Tennessee.
 
-* **From Johnson City, TN**: Take I-26 west toward Kingsport and follow the appropriate local roads toward Greenway Street.
-* **From Bristol, TN**: Take I-81 south toward Kingsport, then connect with I-26 west and continue toward the facility.
+* **From [Johnson City, TN](/areas-we-serve/johnson-city-tn/)**: Take I-26 west toward Kingsport and follow the appropriate local roads toward Greenway Street.
+* **From [Bristol, TN](/areas-we-serve/bristol-tn-va/)**: Take I-81 south toward Kingsport, then connect with I-26 west and continue toward the facility.
 * **From Greeneville, TN**: Follow TN-93 north toward Kingsport and use connecting roads to reach the Greenway Street area.
 * **From Church Hill, TN**: Take US-11W east toward Kingsport and follow local directions to Greenway Street.
 
