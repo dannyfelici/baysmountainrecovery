@@ -103,7 +103,7 @@ If you're looking for inpatient alcohol rehab near you, call [(423) 214-1113](te
 
 ## Insurance and Admissions for Alcohol Rehab
 
-Many health insurance plans provide coverage for medically necessary alcohol addiction treatment, including residential care. However, your benefits, authorization requirements, and out-of-pocket costs depend on your individual policy.
+Many [health insurance plans provide coverage](/insurance-verification/does-insurance-cover-rehab/) for medically necessary alcohol addiction treatment, including residential care. However, your benefits, authorization requirements, and out-of-pocket costs depend on your individual policy.
 
 We work with major insurance providers to help make addiction treatment more accessible. Our admissions team can verify your benefits, explain your coverage options, and help determine whether medical detox or residential treatment is the right level of care for your needs.
 

@@ -13,7 +13,7 @@ faqs: [{"q": "Will Quitting Alcohol Help My Depression?", "a": "It often does, e
 
 ## Why It Is So Hard to Tell
 
-Poor sleep, low energy, trouble concentrating, and losing interest in things you used to enjoy can come from depression. They can also come from heavy drinking or from withdrawal.
+Poor sleep, low energy, trouble concentrating, and losing interest in things you used to enjoy can come from depression. They can also come from heavy drinking or from withdrawal. Some people also feel [more anxious after they stop drinking](/blog/why-do-i-feel-more-anxious-since-i-stopped-drinking/).
 
 Each one can also make the other worse. A person may drink because of a low mood, sleep badly, and feel worse the next day. After months of this, the starting point is hard to see, and family members may remember it differently.
 
