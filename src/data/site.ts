@@ -29,7 +29,7 @@ export const nav: NavItem[] = [
   // To bring them back, remove that flag and restore these children:
   // { label: 'Our Team', href: '/about/our-team/' },
   // { label: 'Our Facility', href: '/about/facility/' },
-  { label: 'About', href: '/about/' },
+  { label: 'About', href: '/about/', children: [{ label: 'Careers', href: '/careers/' }] },
   {
     label: 'Detox',
     href: '/detox/',
@@ -51,13 +51,21 @@ export const nav: NavItem[] = [
       { label: 'Meth Addiction', href: '/addiction/meth/' },
     ],
   },
+  {
+    label: 'Co-Occurring Disorders',
+    href: '/co-occurring-disorders/',
+    children: [
+      { label: 'Depression and Addiction', href: '/co-occurring-disorders/depression/' },
+      { label: 'Anxiety and Addiction', href: '/co-occurring-disorders/anxiety/' },
+      { label: 'Dual Diagnosis Therapy', href: '/co-occurring-disorders/dual-diagnosis-therapy/' },
+    ],
+  },
   { label: 'Therapies', href: '/therapies/' },
   {
     label: 'Contact',
     href: '/contact/',
     children: [{ label: 'Insurance Verification', href: '/insurance-verification/' }],
   },
-  { label: 'Careers', href: '/careers/' },
 ];
 
 export const footerLinks = [
@@ -65,6 +73,7 @@ export const footerLinks = [
   { label: 'Detox', href: '/detox/' },
   { label: 'Residential Treatment', href: '/residential-treatment/' },
   { label: 'Addiction Treatment', href: '/addiction/' },
+  { label: 'Co-Occurring Disorders', href: '/co-occurring-disorders/' },
   { label: 'Therapies', href: '/therapies/' },
   { label: 'Areas We Serve', href: '/areas-we-serve/' },
   { label: 'Insurance Verification', href: '/insurance-verification/' },

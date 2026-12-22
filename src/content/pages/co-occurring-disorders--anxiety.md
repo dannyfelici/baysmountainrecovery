@@ -37,7 +37,7 @@ Do not stop heavy drinking or benzodiazepine use on your own without medical adv
 
 ## Treating Anxiety and Addiction Together
 
-When someone has a substance use disorder and anxiety, it is usually better to treat both at the same time than one after the other. At Bays Mountain Recovery, treatment can begin with [medical detox](/detox/), where withdrawal is managed under medical supervision. When it is clinically appropriate, you can move to [residential treatment](/residential-treatment/) in the same building. Mental health support is part of that care, so anxiety is addressed during the same stay.
+When someone has a substance use disorder and anxiety, it is usually better to [treat both at the same time](/co-occurring-disorders/) than one after the other. At Bays Mountain Recovery, treatment can begin with [medical detox](/detox/), where withdrawal is managed under medical supervision. When it is clinically appropriate, you can move to [residential treatment](/residential-treatment/) in the same building. [Mental health support](/co-occurring-disorders/dual-diagnosis-therapy/) is part of that care, so anxiety is addressed during the same stay.
 
 ## A Quieter Place to Begin
 

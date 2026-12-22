@@ -132,7 +132,7 @@ This connected approach helps reduce disruption during a vulnerable time and all
 
 Substance use disorders frequently occur alongside mental health challenges such as anxiety, depression, and trauma-related symptoms. For some people, alcohol or drugs become a way to cope with emotional pain or overwhelming experiences. Over time, substance use can make these symptoms worse, creating a cycle that becomes difficult to manage.
 
-Bays Mountain Recovery provides addiction treatment for adults with co-occurring mental health conditions. Our approach recognizes that substance use and mental health can influence one another and that recovery may require support for both.
+Bays Mountain Recovery provides addiction treatment for adults with [co-occurring mental health conditions](/co-occurring-disorders/). Our approach recognizes that substance use and mental health can influence one another and that recovery may require support for both.
 
 By addressing these concerns together, treatment can help you develop healthier coping strategies, improve emotional well-being, and build a stronger foundation for lasting recovery.
 
