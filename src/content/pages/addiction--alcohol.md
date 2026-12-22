@@ -81,7 +81,7 @@ Depending on your individual needs, alcohol addiction treatment may help you:
 * Explore personal experiences that may contribute to alcohol use.
 * Build confidence in navigating everyday life without alcohol.
 
-Alcohol use disorder can also occur alongside anxiety, depression, trauma-related symptoms, and other mental health challenges. Bays Mountain Recovery provides addiction treatment that considers co-occurring mental health conditions as part of an individualized recovery plan.
+Alcohol use disorder can also occur alongside anxiety, depression, trauma-related symptoms, and other mental health challenges. Bays Mountain Recovery provides addiction treatment that considers [co-occurring mental health conditions](/co-occurring-disorders/) as part of an individualized recovery plan.
 
 The goal is to help you understand your relationship with alcohol while developing skills that support your emotional well-being and continued recovery.
 

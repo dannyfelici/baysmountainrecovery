@@ -9,7 +9,7 @@ image: "reservoir-calm"
 lede: "Recovery is about more than overcoming addiction. It's about rebuilding your health, restoring relationships, finding hope, and creating a better future for yourself and the people you care about. At Bays Mountain Recovery, we believe everyone deserves the opportunity to make those changes in an environment built on compassion, dignity, and respect."
 faqs: []
 ---
-Located in Kingsport, Tennessee, Bays Mountain Recovery is dedicated to helping adults overcome substance use disorders and address co-occurring mental health conditions. Our approach brings together medical detox and residential addiction treatment, creating a connected path toward recovery.
+Located in Kingsport, Tennessee, Bays Mountain Recovery is dedicated to helping adults overcome substance use disorders and address [co-occurring mental health conditions](/co-occurring-disorders/). Our approach brings together medical detox and residential addiction treatment, creating a connected path toward recovery.
 
 We're proud to be part of East Tennessee, and our commitment extends beyond the individuals who seek treatment. We recognize that healthier individuals can help build stronger families, and stronger families help create healthier communities.
 

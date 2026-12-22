@@ -75,7 +75,7 @@ Opioid addiction affects more than your physical health. Cravings, stress, emoti
 
 For many people, medications are also an important part of ongoing opioid addiction treatment. FDA-approved medications such as buprenorphine, methadone, and naltrexone can help reduce opioid use, support recovery, and lower the risk of overdose. When combined with appropriate counseling and recovery support, medication-based treatment can be an effective approach to managing opioid use disorder (2, 3).
 
-Opioid addiction can also occur alongside anxiety, depression, trauma-related symptoms, and other mental health concerns. At Bays Mountain Recovery, we recognize the importance of addressing co-occurring mental health conditions while helping adults develop the skills, stability, and personal connections that support continued recovery.
+Opioid addiction can also occur alongside anxiety, depression, trauma-related symptoms, and other mental health concerns. At Bays Mountain Recovery, we recognize the importance of addressing [co-occurring mental health conditions](/co-occurring-disorders/) while helping adults develop the skills, stability, and personal connections that support continued recovery.
 
 ## Rebuilding Connections and Preparing for Life After Rehab
 

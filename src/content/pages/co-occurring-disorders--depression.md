@@ -31,11 +31,11 @@ These signs can look like the effects of substance use or withdrawal. A clinical
 
 ## Does It Matter Which Came First?
 
-Some people have depression before they ever use a substance. Others notice low mood only after use becomes regular. Often the order is hard to tell, and it does not decide the next step. NIDA says that when someone has both a substance use disorder and another mental health condition, it is usually better to treat them at the same time than one after the other.
+Some people have depression before they ever use a substance. Others notice low mood only after use becomes regular. Often the order is hard to tell, and it does not decide the next step. NIDA says that when someone has both a substance use disorder and another mental health condition, it is usually better to [treat them at the same time](/co-occurring-disorders/) than one after the other.
 
 ## Treating Depression and Addiction Together
 
-Treatment can begin with [medical detox](/detox/), where withdrawal is managed under medical supervision. When it is clinically appropriate, you can move to [residential treatment](/residential-treatment/) in the same building. Mental health support is part of that care, so depression is addressed alongside substance use and not left until later.
+Treatment can begin with [medical detox](/detox/), where withdrawal is managed under medical supervision. When it is clinically appropriate, you can move to [residential treatment](/residential-treatment/) in the same building. [Mental health support](/co-occurring-disorders/dual-diagnosis-therapy/) is part of that care, so depression is addressed alongside substance use and not left until later.
 
 ## Help Right Now
 

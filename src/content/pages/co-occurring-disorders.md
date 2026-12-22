@@ -23,11 +23,11 @@ Each condition can affect the other. Alcohol or drug use can make mood, sleep an
 
 ### Depression and Addiction
 
-Depression can bring a low mood, changes in sleep and a loss of interest in things you used to enjoy. Drinking or drug use can deepen those symptoms, so care for depression and addiction looks at how each one is affecting you.
+Depression can bring a low mood, changes in sleep and a loss of interest in things you used to enjoy. Drinking or drug use can deepen those symptoms, so [care for depression and addiction](/co-occurring-disorders/depression/) looks at how each one is affecting you.
 
 ### Anxiety and Addiction
 
-You may drink or use to calm constant worry, panic or restlessness. The relief doesn't last, and withdrawal can raise anxiety for a while. Both matter when planning treatment for anxiety and addiction.
+You may drink or use to calm constant worry, panic or restlessness. The relief doesn't last, and withdrawal can raise anxiety for a while. Both matter when planning [treatment for anxiety and addiction](/co-occurring-disorders/anxiety/).
 
 ### PTSD and Addiction
 
@@ -60,7 +60,7 @@ Don't stop heavy drinking or benzodiazepine use on your own without medical advi
 
 When clinically appropriate, you can move from detox into [residential care](/residential-treatment/) at the same facility. Your plan starts with an assessment of your substance use, your physical and mental health and what's going on in your life. Your days may include counseling, therapeutic activities and addiction education, and your plan can change as your needs do.
 
-In therapy for co-occurring disorders, you can work on how your symptoms and your substance use affect each other.
+In [therapy for co-occurring disorders](/co-occurring-disorders/dual-diagnosis-therapy/), you can work on how your symptoms and your substance use affect each other.
 
 ### Planning for Home
 

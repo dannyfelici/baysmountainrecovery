@@ -146,7 +146,7 @@ Alcohol use disorder often occurs alongside mental health challenges such as anx
 
 Alcohol withdrawal may also temporarily intensify anxiety, sleep problems, irritability, and emotional distress.
 
-Bays Mountain Recovery provides addiction treatment for adults with co-occurring mental health conditions. Considering these needs during assessment and treatment helps create a more individualized approach to withdrawal management and continued recovery.
+Bays Mountain Recovery provides addiction treatment for adults with [co-occurring mental health conditions](/co-occurring-disorders/). Considering these needs during assessment and treatment helps create a more individualized approach to withdrawal management and continued recovery.
 
 As physical stabilization progresses, additional treatment can help address the relationship between alcohol use and mental health.
 
